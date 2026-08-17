@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>آکادمی والیبال هدف | حرفه‌ای ترین مرکز آموزش والیبال</title>
+    <!-- Font Awesome 6 (Free Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Vazirmatn (modern Persian font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="setting.css">
+</head>
+<body>
+    
+    <header class="header">
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <i class="fas fa-volleyball-ball"></i>
+                <h1>آکادمی <span>هدف</span></h1>
+            </div>
+            <button class="menu-toggle" id="mobileMenuBtn" aria-label="منو"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">خانه</a></li>
+                <li><a href="index.html">امکانات</a></li>
+                <li><a href="coaches.html">مربیان</a></li>
+                <li><a href="schedule.html">زمانبندی</a></li>
+                <li><a href="#register">ثبت‌نام</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+    <!-- فرم ثبت نام آنلاین + جاوا اسکریپت -->
+    <section id="register" class="section" style="background: linear-gradient(to bottom, #ffffff, #f8fafc);">
+        <div class="container">
+            <h2 class="section-title">ثبت‌نام در آکادمی هدف</h2>
+            <div class="form-container" id="registerFormCard">
+                <form id="volleyForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> نام و نام خانوادگی</label>
+                        <input type="text" id="fullname" placeholder="مثال: محمد رضایی" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone-alt"></i> شماره تماس</label>
+                        <input type="tel" id="phone" placeholder="۰۹۱۲۱۲۳۴۵۶۷" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar"></i> سن</label>
+                        <input type="number" id="age" placeholder="سن خود را وارد کنید" min="7" max="45" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-layer-group"></i> سطح والیبال</label>
+                        <select id="level" required>
+                            <option value="" disabled selected>سطح خود را انتخاب کنید</option>
+                            <option value="مبتدی">مبتدی (بدون آشنایی)</option>
+                            <option value="متوسط">متوسط (آشنایی با پاس و سرویس)</option>
+                            <option value="پیشرفته">پیشرفته (مسابقات رسمی)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-clock"></i> گروه مورد نظر</label>
+                        <select id="group" required>
+                            <option value="" disabled selected>گروه سنی را انتخاب کنید</option>
+                            <option value="نونهالان (۷-۱۰)">نونهالان (۷-۱۰ سال)</option>
+                            <option value="نوجوانان (۱۱-۱۴)">نوجوانان (۱۱-۱۴ سال)</option>
+                            <option value="بزرگسالان (۱۵+)">بزرگسالان (۱۵+)</option>
+                            <option value="بانوان">بانوان (همه سنین)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-check-circle"></i> ثبت نام در آکادمی هدف</button>
+                    <div id="formFeedback" style="margin-top: 1rem;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+            <i class="fas fa-volleyball-ball"></i>
+            <h1 style="font-size:1.6rem;">آکادمی <span>هدف</span></h1>
+        </div>
+        <p>آیدی تلگرام:Hadaf_vollayball_tabriz </p>
+        <p>تلفن تماس:۰۹۳۵۶۲۱۷۳۱۶  </p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/hadaf_vollayball_tabriz/?__pwa=1#"><i class="fab fa-instagram"></i></a>
+            <a href="https://t.me/@Hadaf_vollayball_tabriz"><i class="fab fa-telegram"></i></a>
+            <a href="https://wa.me/989356217316"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p style="margin-top: 2rem;">&copy; ۲۰۲۵ آکادمی والیبال هدف - پرورش استعدادهای والیبال ایران</p>
+    </div>
+</footer>
+
+
+</body>
+</html>
